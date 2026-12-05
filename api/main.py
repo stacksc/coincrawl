@@ -1,4 +1,4 @@
-"""CoinCrawl API (read-only): find coin shows and numismatic conventions by ZIP, radius, state, date and category."""
+"""CoinCrawl API (read-only): find coin, paper-money and currency shows and numismatic conventions by ZIP, radius, state, date and category."""
 from __future__ import annotations
 
 import html
@@ -301,8 +301,8 @@ def show(show_id: str):
 
 
 # ───────────── Frontend (built web/dist), registered last so /api wins ─────────────
-DEFAULT_TITLE = "CoinCrawl: find coin shows near you"
-DEFAULT_DESC = "Find upcoming coin shows, currency expos and numismatic conventions by ZIP, radius, state and date."
+DEFAULT_TITLE = "CoinCrawl: find coin and currency shows near you"
+DEFAULT_DESC = "Find upcoming coin shows, paper-money and currency expos, Confederate and obsolete note shows, and numismatic conventions by ZIP, radius, state and date."
 
 
 def _render_index(path: str, title: str = DEFAULT_TITLE, desc: str = DEFAULT_DESC, status: int = 200) -> HTMLResponse:
