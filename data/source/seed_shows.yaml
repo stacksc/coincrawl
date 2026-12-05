@@ -1,0 +1,2855 @@
+# Hand-seeded major shows. Only add a show after checking the organizer's own page; last_verified is that date.
+# Merge new batches with: python data/merge_seed.py batch.yaml --write
+- name: New Hampshire Coin & Currency Expo (December 2026)
+  start_date: '2026-12-04'
+  end_date: '2026-12-05'
+  city: Manchester
+  state: NH
+  venue: DoubleTree by Hilton Manchester Downtown, 700 Elm Street
+  categories:
+  - coins
+  - bullion
+  admission: $7.00 per person per day (online or at the door)
+  organizer: EBW Productions, LLC
+  url: https://nhcoinexpo.com
+  series_id: nh-coin-currency-expo
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://nhcoinexpo.com
+  event_type: show
+  zip: '03105'
+- name: Detroit Area Coin Show
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Southfield
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: detroit-area-coin-shows
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: New Hope Banquet Hall
+  address: 24222 W. Nine Mile Rd.
+  zip: '48033'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Hollywood Coin Show
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Hollywood
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: hollywood-fl-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  address: 2349 Taylor St
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33023'
+- name: Apopka Monthly Coin Show
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: Dedham Coin Show
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Dedham
+  state: MA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: dedham-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Holiday Inn
+  address: 55 Ariadne Road
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '02026'
+- name: Annandale Coin Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-13'
+  city: Annandale
+  state: VA
+  categories:
+  - coins
+  url: https://www.reedededge.com/reeded-edge-2017-show-schedule
+  series_id: annandale-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Ernst Community Cultural Center, NOVA
+  address: 8430 Center Drive
+  zip: '22003'
+  organizer: The Reeded Edge
+  source_url: https://www.reedededge.com/reeded-edge-2017-show-schedule
+- name: Schertz Coin Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Schertz
+  state: TX
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: schertz-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Schertz Civic Center, Bldg 5
+  address: 1400 Schertz Pkwy
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '78154'
+- name: Royal Oak Coins & Collectibles Show
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Royal Oak
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: royal-oak-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Royal Oak Detroit Elks Lodge #34'
+  address: 2401 E. 4th St.
+  zip: '48067'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: New Baltimore Monthly Coin Show
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: New Baltimore
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: new-baltimore-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Lempke-Blackwell VFW Post 7573
+  address: 35011 23 Mile Rd.
+  zip: '48047'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Auburn Coin Show
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Auburn
+  state: MA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: auburn-ma-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Elks Lodge
+  address: 754 Southbridge St.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '01501'
+- name: Orange Coin Show
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Orange
+  state: CT
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: orange-ct-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Legion
+  address: 630 Grassy Hill Road
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '06477'
+- name: Horst Auctioneers Coin Auction (December)
+  event_type: auction
+  start_date: 2026-12-17
+  end_date: 2026-12-17
+  venue: Horst Auctioneers
+  address: 50 Durlach Road
+  city: Ephrata
+  state: PA
+  zip: '17522'
+  categories:
+  - coins
+  organizer: Horst Auctioneers
+  url: https://www.horstauction.com/coin-currency-auctions/upcoming-coin-currency-auctions/december-17-2026-coin-auction/
+  series_id: horst-coin-auction
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://www.horstauction.com/coin-currency-auctions/upcoming-coin-currency-auctions/december-17-2026-coin-auction/
+- name: Santa Clara Coin Show
+  start_date: '2026-12-18'
+  end_date: '2026-12-19'
+  city: Santa Clara
+  state: CA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: santa-clara-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: 'American Legion Post #419'
+  address: 958 Homestead Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '95052'
+- name: Grand Rapids Monthly Coin Show
+  start_date: '2026-12-19'
+  end_date: '2026-12-19'
+  city: Walker
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: grand-rapids-monthly-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Neil Fonger American Legion Post 179
+  address: 2327 Wilson Ave.
+  zip: '49534'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Naugatuck Coin Show
+  start_date: '2026-12-19'
+  end_date: '2026-12-19'
+  city: Naugatuck
+  state: CT
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: naugatuck-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: 'American Legion Post #17'
+  address: 21 Cedar St.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '06770'
+- name: Greater Atlanta Coin Show
+  start_date: '2026-12-20'
+  end_date: '2026-12-20'
+  city: Marietta
+  state: GA
+  categories:
+  - coins
+  url: https://www.marietta.com/greater-atlanta-coin-show
+  series_id: greater-atlanta-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: IAM Union Hall Local Lodge 709
+  address: 1032 South Marietta Pkwy SE
+  zip: '30060'
+  admission: Free
+  organizer: Greater Atlanta Coin Show
+  source_url: https://www.marietta.com/greater-atlanta-coin-show
+- name: Nashua Coin Show
+  start_date: '2026-12-20'
+  end_date: '2026-12-20'
+  city: Nashua
+  state: NH
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: nashua-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Alpine Grove Events Centre
+  address: 19 S. Depot St.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '03060'
+- name: Tri-State Coin, Currency and Stamp Show
+  start_date: '2026-12-20'
+  end_date: '2026-12-20'
+  city: Langhorne
+  state: PA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: tri-state-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Sheraton Bucks County
+  address: 400 Oxford Valley Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '19049'
+- name: Cheektowaga Coin Show
+  start_date: '2026-12-20'
+  end_date: '2026-12-20'
+  city: Cheektowaga
+  state: NY
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: cheektowaga-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: The Knights Event Center
+  address: 2735 Union Road
+  zip: '14227'
+  source_url: https://www.numismaticnews.net/events/show-calendar
+- name: Livonia Monthly Coin Show
+  start_date: '2026-12-27'
+  end_date: '2026-12-27'
+  city: Livonia
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: livonia-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Livonia Elks Lodge #2246'
+  address: 31117 Plymouth Rd.
+  zip: '48150'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Greenacres Monthly Coin Show
+  start_date: '2026-12-27'
+  end_date: '2026-12-27'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: Devens Coin Show
+  start_date: '2026-12-27'
+  end_date: '2026-12-27'
+  city: Devens
+  state: MA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: devens-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Spring Hill Suites
+  address: 31 Andrews Parkway
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '01434'
+- name: North Attleboro Coin Show
+  start_date: '2026-12-27'
+  end_date: '2026-12-27'
+  city: North Attleboro
+  state: MA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: north-attleboro-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Elks Club
+  address: 52 Bulfinch St.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '02760'
+- name: Cincinnati Coin Show
+  start_date: '2026-12-27'
+  end_date: '2026-12-27'
+  city: Cincinnati
+  state: OH
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: cincinnati-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Legion Post 530
+  address: 11100 Winton Rd.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '45217'
+- name: Royal Oak Coins & Collectibles Show
+  start_date: '2027-01-03'
+  end_date: '2027-01-03'
+  city: Royal Oak
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: royal-oak-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Royal Oak Detroit Elks Lodge #34'
+  address: 2401 E. 4th St.
+  zip: '48067'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Apopka Monthly Coin Show
+  start_date: '2027-01-03'
+  end_date: '2027-01-03'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: FUN Convention (winter)
+  start_date: '2027-01-07'
+  end_date: '2027-01-10'
+  city: Orlando
+  state: FL
+  categories:
+  - multi
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: fun-winter
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Orange County Convention Center
+  organizer: Florida United Numismatists
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32812'
+- name: Detroit Area Coin Show
+  start_date: '2027-01-10'
+  end_date: '2027-01-10'
+  city: Southfield
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: detroit-area-coin-shows
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: New Hope Banquet Hall
+  address: 24222 W. Nine Mile Rd.
+  zip: '48033'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Orange Coin Show
+  start_date: '2027-01-10'
+  end_date: '2027-01-10'
+  city: Orange
+  state: CT
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: orange-ct-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Legion Hall
+  address: 630 Grassy Hill Road
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '06477'
+- name: Lutherville-Timonium Coin Show
+  start_date: '2027-01-10'
+  end_date: '2027-01-10'
+  city: Lutherville-Timonium
+  state: MD
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: lutherville-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Embassy Suites
+  address: 213 International Circle
+  zip: '21093'
+  source_url: https://www.numismaticnews.net/events/show-calendar
+- name: New York International Numismatic Convention (NYINC)
+  start_date: '2027-01-14'
+  end_date: '2027-01-17'
+  city: New York
+  state: NY
+  categories:
+  - coins
+  - currency
+  - multi
+  url: https://www.nyinc.info
+  series_id: nyinc
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: InterContinental New York Barclay Hotel
+  address: 111 East 48th Street
+  zip: '10017'
+  admission: Public 3-day pass (Fri-Sun) $30
+  source_url: https://www.nyinc.info
+- name: Conroe Coin Show
+  start_date: '2027-01-14'
+  end_date: '2027-01-16'
+  city: Conroe
+  state: TX
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: conroe-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Lone Star Convention Center
+  address: 9055 Airport Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '77305'
+- name: Wilmington Coin Show
+  start_date: '2027-01-14'
+  end_date: '2027-01-16'
+  city: New Castle
+  state: DE
+  categories:
+  - coins
+  url: https://sites.google.com/site/wilmingtoncoinclubofdelaware/wilmington-coin-show
+  series_id: wilmington-coin-show
+  last_verified: '2026-12-04'
+  venue: Nur Shrine Temple
+  address: 198 South DuPont Highway
+  zip: '19720'
+  admission: $5 adults 18+ (all 3 days); 17 and under free
+  table_count: 60
+  organizer: Wilmington Coin Club of Delaware
+  source: seed
+  source_url: https://sites.google.com/site/wilmingtoncoinclubofdelaware/wilmington-coin-show
+- name: Vero Beach Coin Show
+  start_date: '2027-01-16'
+  end_date: '2027-01-17'
+  city: Vero Beach
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: vero-beach-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Vero Beach Community Center
+  address: 2266 14th Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32961'
+- name: Springdale Coin Show
+  start_date: '2027-01-16'
+  end_date: '2027-01-16'
+  city: Springdale
+  state: PA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: springdale-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Syria Shriners Center
+  address: 1877 Shriners Way
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '15144'
+- name: Lincoln Coin Club Coin & Collectibles Show
+  start_date: '2027-01-17'
+  end_date: '2027-01-17'
+  city: Southgate
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: lincoln-coin-club-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Southgate Civic Center Annex / Parkside Gardens
+  address: 14700 Reaume Pkwy.
+  zip: '48195'
+  organizer: Lincoln Coin Club
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: New Baltimore Monthly Coin Show
+  start_date: '2027-01-17'
+  end_date: '2027-01-17'
+  city: New Baltimore
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: new-baltimore-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Lempke-Blackwell VFW Post 7573
+  address: 35011 23 Mile Rd.
+  zip: '48047'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Hilliard Coin Show
+  start_date: '2027-01-17'
+  end_date: '2027-01-17'
+  city: Hilliard
+  state: OH
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: hilliard-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Franklin County Fairgrounds
+  address: 4100 Columbia St.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '43026'
+- name: Perry Coin Show
+  start_date: '2027-01-22'
+  end_date: '2027-01-23'
+  city: Perry
+  state: GA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: perry-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Georgia National Fairgrounds
+  address: 401 Larry Walker Pkwy
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '31069'
+- name: San Diego Coin Show
+  start_date: '2027-01-23'
+  end_date: '2027-01-24'
+  city: San Diego
+  state: CA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: san-diego-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Liberty Station Conference Center
+  address: 2600 Laning Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '92103'
+- name: Greenacres Monthly Coin Show
+  start_date: '2027-01-24'
+  end_date: '2027-01-24'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: Pittsburgh Coin Show
+  start_date: '2027-01-24'
+  end_date: '2027-01-24'
+  city: Pittsburgh
+  state: PA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: pittsburgh-castle-shannon-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Castle Shannon Fire Hall
+  address: 3800 Library Road
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '15212'
+- name: Tucson Coin Show
+  start_date: '2027-01-24'
+  end_date: '2027-01-24'
+  city: Tucson
+  state: AZ
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: tucson-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Tucson Woman's Club
+  address: 6245 E Bellevue St
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '85721'
+- name: Grapevine Coin Show
+  start_date: '2027-01-29'
+  end_date: '2027-01-31'
+  city: Grapevine
+  state: TX
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: grapevine-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Grapevine Convention Center
+  address: 1209 S. Main St
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '76051'
+- name: Charleston Coin Show
+  start_date: '2027-01-29'
+  end_date: '2027-01-31'
+  city: Charleston
+  state: SC
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: charleston-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Exchange Park Fairgrounds
+  address: 9850 US Hwy 78
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '29403'
+- name: Low Country Winter Coin Show
+  start_date: '2027-01-29'
+  end_date: '2027-01-31'
+  city: Ladson
+  state: SC
+  categories:
+  - coins
+  organizer: Low Country Coin Club
+  url: https://lowcountrycoinclub.com/coin-shows
+  series_id: low-country-winter-coin-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://lowcountrycoinclub.com/coin-shows
+  event_type: show
+  zip: '29456'
+- name: Orange Coin Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Orange
+  state: CT
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: orange-ct-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Legion Hall
+  address: 630 Grassy Hill Road
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '06477'
+- name: Vienna Coin Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Vienna
+  state: VA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: vienna-va-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Vienna Community Center
+  address: 120 Cherry St.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '22181'
+- name: Livonia Monthly Coin Show
+  start_date: '2027-01-31'
+  end_date: '2027-01-31'
+  city: Livonia
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: livonia-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Livonia Elks Lodge #2246'
+  address: 31117 Plymouth Rd.
+  zip: '48150'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Whitman Washington, DC Coin Expo
+  start_date: '2027-02-04'
+  end_date: '2027-02-06'
+  city: Washington
+  state: DC
+  categories:
+  - coins
+  url: https://whitmanexpo.com
+  series_id: whitman-expo
+  last_verified: '2026-12-04'
+  venue: Walter E. Washington Convention Center
+  address: 801 Allen Y. Lew Place NW
+  admission: Free
+  organizer: Whitman Expos
+  source: seed
+  source_url: https://whitmanexpo.com
+  zip: '20436'
+- name: Grand Rapids Monthly Coin Show
+  start_date: '2027-02-06'
+  end_date: '2027-02-06'
+  city: Walker
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: grand-rapids-monthly-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Neil Fonger American Legion Post 179
+  address: 2327 Wilson Ave.
+  zip: '49534'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Pittsburgh Coin Show
+  start_date: '2027-02-06'
+  end_date: '2027-02-06'
+  city: Pittsburgh
+  state: PA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: pittsburgh-crowne-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Crowne Plaza South
+  address: 164 Ft. Couch Rd.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '15212'
+- name: Detroit Area Coin Show
+  start_date: '2027-02-07'
+  end_date: '2027-02-07'
+  city: Southfield
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: detroit-area-coin-shows
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: New Hope Banquet Hall
+  address: 24222 W. Nine Mile Rd.
+  zip: '48033'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Royal Oak Coins & Collectibles Show
+  start_date: '2027-02-07'
+  end_date: '2027-02-07'
+  city: Royal Oak
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: royal-oak-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Royal Oak Detroit Elks Lodge #34'
+  address: 2401 E. 4th St.
+  zip: '48067'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Apopka Monthly Coin Show
+  start_date: '2027-02-07'
+  end_date: '2027-02-07'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: Charlotte Coin Club Annual Show
+  start_date: '2027-02-12'
+  end_date: '2027-02-13'
+  city: Concord
+  state: NC
+  categories:
+  - coins
+  url: https://www.charlottecoinclub.org/show.htm
+  series_id: charlotte-coin-club-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Cabarrus Arena and Events Center
+  address: 4751 State Hwy 49
+  zip: '28025'
+  organizer: Charlotte Coin Club
+  source_url: https://www.charlottecoinclub.org/show.htm
+- name: Birmingham-Bloomfield Coin Club Annual Coin Show
+  start_date: '2027-02-14'
+  end_date: '2027-02-14'
+  city: Commerce Township
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: birmingham-bloomfield-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Multi-Lakes Conservation Association
+  address: 3860 Newton Rd.
+  zip: '48382'
+  organizer: Birmingham-Bloomfield Coin Club
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: El Paso Coin Show
+  start_date: '2027-02-19'
+  end_date: '2027-02-20'
+  city: El Paso
+  state: TX
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: el-paso-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Marriott of El Paso Grand Ballroom
+  address: 1600 Airway Blvd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '79907'
+- name: Olive Branch Coin Show
+  start_date: '2027-02-19'
+  end_date: '2027-02-20'
+  city: Olive Branch
+  state: MS
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: olive-branch-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Conference Center
+  address: 7300 Hacks Cross Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '38654'
+- name: Winter International Coin Show
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: Troy
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: troy-winter-international-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: American Polish Cultural Center
+  address: 2975 E. Maple Rd.
+  zip: '48083'
+  organizer: Polish American Numismatic Society
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: New Baltimore Monthly Coin Show
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: New Baltimore
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: new-baltimore-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Lempke-Blackwell VFW Post 7573
+  address: 35011 23 Mile Rd.
+  zip: '48047'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Hilliard Coin Show
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: Hilliard
+  state: OH
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: hilliard-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Franklin County Fairgrounds
+  address: 4100 Columbia St.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '43026'
+- name: Livonia Monthly Coin Show
+  start_date: '2027-02-28'
+  end_date: '2027-02-28'
+  city: Livonia
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: livonia-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Livonia Elks Lodge #2246'
+  address: 31117 Plymouth Rd.
+  zip: '48150'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Greenacres Monthly Coin Show
+  start_date: '2027-02-28'
+  end_date: '2027-02-28'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: ANA National Money Show 2027
+  start_date: '2027-03-04'
+  end_date: '2027-03-06'
+  city: Virginia Beach
+  state: VA
+  categories:
+  - coins
+  url: https://www.money.org/nationalmoneyshow
+  series_id: ana-national-money-show
+  last_verified: '2026-12-04'
+  venue: Virginia Beach Convention Center
+  address: 1000 19th Street
+  admission: Thu-Fri $10 public; free for ANA members, under 12, military; free for
+    everyone Sat
+  organizer: American Numismatic Association
+  source: seed
+  source_url: https://www.money.org/nationalmoneyshow
+  zip: '23460'
+- name: Tennessee State Numismatic Society Spring Show
+  start_date: '2027-03-05'
+  end_date: '2027-03-07'
+  city: Chattanooga
+  state: TN
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: tsns-spring
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Camp Jordan Arena
+  organizer: Tennessee State Numismatic Society
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '37403'
+- name: Royal Oak Coins & Collectibles Show
+  start_date: '2027-03-07'
+  end_date: '2027-03-07'
+  city: Royal Oak
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: royal-oak-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Royal Oak Detroit Elks Lodge #34'
+  address: 2401 E. 4th St.
+  zip: '48067'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Apopka Monthly Coin Show
+  start_date: '2027-03-07'
+  end_date: '2027-03-07'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: Livermore Coin Show
+  start_date: '2027-03-07'
+  end_date: '2027-03-07'
+  city: Livermore
+  state: CA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: livermore-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Elks Lodge
+  address: 940 Larkspur Dr
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '94550'
+- name: Long Beach Expo (spring)
+  start_date: '2027-03-10'
+  end_date: '2027-03-14'
+  city: Long Beach
+  state: CA
+  categories:
+  - coins
+  - currency
+  url: https://www.longbeachexpo.com
+  series_id: long-beach-expo
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Long Beach Convention Center
+  organizer: Stack's Bowers Galleries
+  source_url: https://www.longbeachexpo.com
+  zip: '90813'
+- name: Crescent City Coin Club Coin Show
+  start_date: '2027-03-12'
+  end_date: '2027-03-13'
+  city: Kenner
+  state: LA
+  categories:
+  - coins
+  url: https://www.nolacoinclub.org/
+  series_id: crescent-city-coin-club-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: The Landing Ballroom (Columbus Room)
+  address: 3310 Florida Ave
+  zip: '70065'
+  admission: Free
+  organizer: Crescent City Coin Club
+  source_url: https://www.nolacoinclub.org/
+- name: Grand Rapids Monthly Coin Show
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Walker
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: grand-rapids-monthly-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Neil Fonger American Legion Post 179
+  address: 2327 Wilson Ave.
+  zip: '49534'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Lansing Coin Club Coin Show
+  start_date: '2027-03-14'
+  end_date: '2027-03-14'
+  city: Lansing
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: lansing-coin-club-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Royal Scot Golf & Bowl
+  address: 4722 W. Grand River Ave.
+  zip: '48906'
+  organizer: Lansing Coin Club
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Detroit Area Coin Show
+  start_date: '2027-03-14'
+  end_date: '2027-03-14'
+  city: Southfield
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: detroit-area-coin-shows
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: New Hope Banquet Hall
+  address: 24222 W. Nine Mile Rd.
+  zip: '48033'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Chillicothe Coin Show
+  start_date: '2027-03-14'
+  end_date: '2027-03-14'
+  city: Chillicothe
+  state: OH
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: chillicothe-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Ross County Fairgrounds
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '45601'
+- name: Lutherville-Timonium Coin Show
+  start_date: '2027-03-14'
+  end_date: '2027-03-14'
+  city: Lutherville-Timonium
+  state: MD
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: lutherville-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Embassy Suites
+  address: 213 International Circle
+  zip: '21093'
+  source_url: https://www.numismaticnews.net/events/show-calendar
+- name: Waco Coin Show
+  start_date: '2027-03-19'
+  end_date: '2027-03-20'
+  city: Waco
+  state: TX
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: waco-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Lee Lockwood Library & Museum
+  address: 2801 W Waco Dr
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '76707'
+- name: Leesburg Coin Show
+  start_date: '2027-03-19'
+  end_date: '2027-03-20'
+  city: Leesburg
+  state: GA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: leesburg-ga-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: The Bindery at Oakland-Lee County Library
+  address: 445 Oakland Pkwy
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '31763'
+- name: Corinth Coin Show
+  start_date: '2027-03-19'
+  end_date: '2027-03-20'
+  city: Corinth
+  state: MS
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: corinth-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: The Crossroads Arena
+  address: 2800 S. Harper Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '38834'
+- name: Arcadia Coin Show
+  start_date: '2027-03-19'
+  end_date: '2027-03-21'
+  city: Arcadia
+  state: CA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: arcadia-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Arcadia Masonic Center
+  address: 50 W. Duarte Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '91066'
+- name: Northwest Coin Club Money Show (spring)
+  start_date: '2027-03-19'
+  end_date: '2027-03-21'
+  city: Brooklyn Center
+  state: MN
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: nw-coin-club-spring
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Earle Brown Heritage Center
+  address: 6155 Earle Brown Dr
+  organizer: Northwest Coin Club
+  zip: '55430'
+  source_url: https://www.numismaticnews.net/events/show-calendar
+- name: New Baltimore Monthly Coin Show
+  start_date: '2027-03-21'
+  end_date: '2027-03-21'
+  city: New Baltimore
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: new-baltimore-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Lempke-Blackwell VFW Post 7573
+  address: 35011 23 Mile Rd.
+  zip: '48047'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: West Chester Coin Club Show
+  start_date: '2027-03-21'
+  end_date: '2027-03-21'
+  city: Exton
+  state: PA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: west-chester-coin-club-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  address: 815 N. Pottstown Pike
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '19341'
+- name: Zelienople Coin Show
+  start_date: '2027-03-21'
+  end_date: '2027-03-21'
+  city: Zelienople
+  state: PA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: zelienople-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Legion Post 474
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '16063'
+- name: New Hampshire Coin & Currency Expo (March 2027)
+  start_date: '2027-03-26'
+  end_date: '2027-03-27'
+  city: Manchester
+  state: NH
+  venue: DoubleTree by Hilton Manchester Downtown, 700 Elm Street
+  categories:
+  - coins
+  - bullion
+  admission: $7.00 per person per day (online or at the door)
+  organizer: EBW Productions, LLC
+  url: https://nhcoinexpo.com
+  series_id: nh-coin-currency-expo
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://nhcoinexpo.com
+  event_type: show
+  zip: '03105'
+- name: Livonia Monthly Coin Show
+  start_date: '2027-03-28'
+  end_date: '2027-03-28'
+  city: Livonia
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: livonia-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Livonia Elks Lodge #2246'
+  address: 31117 Plymouth Rd.
+  zip: '48150'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Greenacres Monthly Coin Show
+  start_date: '2027-03-28'
+  end_date: '2027-03-28'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: PNNA/WCC Spring Coin Show
+  start_date: '2027-04-02'
+  end_date: '2027-04-04'
+  city: Portland
+  state: OR
+  categories:
+  - coins
+  url: https://pdxcoinclub.org/portland-coin-show
+  series_id: pnna-spring-show
+  last_verified: '2026-12-04'
+  venue: Holiday Inn Portland at Columbia Riverfront
+  address: 909 N Hayden Island Drive
+  zip: '97217'
+  organizer: Willamette Coin Club / Pacific Northwest Numismatic Association
+  source: seed
+  source_url: https://pdxcoinclub.org/portland-coin-show
+- name: Livingston County Coin Club Coin Show
+  start_date: '2027-04-03'
+  end_date: '2027-04-03'
+  city: Howell
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: livingston-county-coin-club-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Heart of the Shepherd Church
+  address: 228 N. Burkhart Rd.
+  zip: '48843'
+  organizer: Livingston County Coin Club
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Big Flats Coin Show
+  start_date: '2027-04-03'
+  end_date: '2027-04-03'
+  city: Big Flats
+  state: NY
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: big-flats-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Legion Post
+  address: 45 South Olcott Road
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '14814'
+- name: Bismarck Coin Show
+  start_date: '2027-04-03'
+  end_date: '2027-04-04'
+  city: Bismarck
+  state: ND
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: bismarck-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Bismarck Eagles Club
+  address: 313 N 26th St
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '58505'
+- name: Royal Oak Coins & Collectibles Show
+  start_date: '2027-04-04'
+  end_date: '2027-04-04'
+  city: Royal Oak
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: royal-oak-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Royal Oak Detroit Elks Lodge #34'
+  address: 2401 E. 4th St.
+  zip: '48067'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Apopka Monthly Coin Show
+  start_date: '2027-04-04'
+  end_date: '2027-04-04'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: MSNS 70th Annual Spring Coin Show & Convention
+  start_date: '2027-04-09'
+  end_date: '2027-04-11'
+  city: Waterford Township
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/events/
+  series_id: msns-spring-convention
+  last_verified: '2026-12-04'
+  venue: Oakland Expo Center
+  address: 2212 Mall Dr. E
+  zip: '48328'
+  admission: Free admission and parking
+  organizer: Michigan State Numismatic Society
+  source: seed
+  source_url: https://michigancoinclub.org/events/
+- name: Watertown Coin Show
+  start_date: '2027-04-10'
+  end_date: '2027-04-10'
+  city: Watertown
+  state: SD
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: watertown-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Codington County Extension Building
+  address: 1910 W Kemp Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '57201'
+- name: Detroit Area Coin Show
+  start_date: '2027-04-11'
+  end_date: '2027-04-11'
+  city: Southfield
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: detroit-area-coin-shows
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: New Hope Banquet Hall
+  address: 24222 W. Nine Mile Rd.
+  zip: '48033'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Georgia Numismatic Association Coin Show
+  start_date: '2027-04-16'
+  end_date: '2027-04-18'
+  city: Dalton
+  state: GA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: gna-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Dalton Convention Center
+  organizer: Georgia Numismatic Association
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '30719'
+- name: Grand Rapids Coin Club Coin Show
+  start_date: '2027-04-17'
+  end_date: '2027-04-17'
+  city: Walker
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: grand-rapids-coin-club-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Neil Fonger American Legion Post 179
+  address: 2327 Wilson Ave.
+  zip: '49534'
+  organizer: Grand Rapids Coin Club
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Vienna Coin Show
+  start_date: '2027-04-17'
+  end_date: '2027-04-17'
+  city: Vienna
+  state: VA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: vienna-va-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Vienna Community Center
+  address: 120 Cherry St.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '22181'
+- name: New Baltimore Monthly Coin Show
+  start_date: '2027-04-18'
+  end_date: '2027-04-18'
+  city: New Baltimore
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: new-baltimore-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Lempke-Blackwell VFW Post 7573
+  address: 35011 23 Mile Rd.
+  zip: '48047'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: CSNS 88th Anniversary Convention
+  start_date: '2027-04-21'
+  end_date: '2027-04-24'
+  city: Schaumburg
+  state: IL
+  categories:
+  - multi
+  url: https://www.csns.org/convention
+  series_id: csns-convention
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Schaumburg Renaissance Hotel and Convention Center
+  address: 1551 North Thoreau Drive
+  zip: '60173'
+  admission: Daily $15, 3-day $30; free for members and age 17 and under
+  organizer: Central States Numismatic Society
+  table_count: 415
+  source_url: https://www.csns.org/convention
+- name: Central Alabama Coin Show (spring)
+  start_date: '2027-04-24'
+  end_date: '2027-04-24'
+  city: Trussville
+  state: AL
+  categories:
+  - coins
+  url: https://alabamacoinshow.com/shows
+  series_id: central-alabama-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Trussville Civic Center
+  address: 5381 Trussville-Clay Road
+  zip: '35173'
+  organizer: Central Alabama Coin Show
+  source_url: https://alabamacoinshow.com/shows
+- name: Lexington Coin Show
+  start_date: '2027-04-24'
+  end_date: '2027-04-24'
+  city: Lexington
+  state: NC
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: lexington-nc-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Davidson County Rec. Dept., West Campus
+  address: 555-D W. Center St. Ext.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '27292'
+- name: Livonia Monthly Coin Show
+  start_date: '2027-04-25'
+  end_date: '2027-04-25'
+  city: Livonia
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: livonia-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Livonia Elks Lodge #2246'
+  address: 31117 Plymouth Rd.
+  zip: '48150'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Greenacres Monthly Coin Show
+  start_date: '2027-04-25'
+  end_date: '2027-04-25'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: Sherburne Coin Show
+  start_date: '2027-04-25'
+  end_date: '2027-04-25'
+  city: Sherburne
+  state: NY
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: sherburne-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Legion
+  address: 15 So. Main St.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '13460'
+- name: Cupertino Coin Show
+  start_date: '2027-04-25'
+  end_date: '2027-04-25'
+  city: Cupertino
+  state: CA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: cupertino-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: St. Joseph of Cupertino Church
+  address: 10110 N. De Anza Blvd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '95014'
+- name: Denver Coin Expo
+  start_date: '2027-04-29'
+  end_date: '2027-05-01'
+  city: Denver
+  state: CO
+  categories:
+  - coins
+  url: https://rockymtnexpos.com
+  series_id: denver-coin-expo
+  last_verified: '2026-12-04'
+  venue: National Western Complex
+  address: 4655 Humboldt Street
+  zip: '80216'
+  admission: Day pass $8; 3-day pass $12; ages 12 and under free; cash only
+  source: seed
+  source_url: https://rockymtnexpos.com
+- name: Richmond Coin & Currency Show
+  start_date: '2027-04-29'
+  end_date: '2027-04-29'
+  city: Richmond
+  state: VA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: richmond-coin-currency-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: ACCA Shrine Center
+  address: 1712 Bellevue Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '23218'
+- name: Longview Coin Show
+  start_date: '2027-04-30'
+  end_date: '2027-05-01'
+  city: Longview
+  state: TX
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: longview-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Holiday Inn North
+  address: 300 Tuttle Circle
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '75607'
+- name: Jackson Area Coin Club Coin Show
+  start_date: '2027-05-01'
+  end_date: '2027-05-01'
+  city: Jackson
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: jackson-area-coin-club-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Richard F. Smith American Legion Post #29'
+  address: 3200 Lansing Ave.
+  zip: '49202'
+  organizer: Jackson Area Coin Club
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Cross Lanes Coin Show
+  start_date: '2027-05-01'
+  end_date: '2027-05-01'
+  city: Cross Lanes
+  state: WV
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: cross-lanes-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Tyler Mountain Community Center
+  address: 5380 Big Tyler Road
+  zip: '25313'
+  source_url: https://www.numismaticnews.net/events/show-calendar
+- name: Royal Oak Coins & Collectibles Show
+  start_date: '2027-05-02'
+  end_date: '2027-05-02'
+  city: Royal Oak
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: royal-oak-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Royal Oak Detroit Elks Lodge #34'
+  address: 2401 E. 4th St.
+  zip: '48067'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Apopka Monthly Coin Show
+  start_date: '2027-05-02'
+  end_date: '2027-05-02'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: Norwich Coin Show
+  start_date: '2027-05-02'
+  end_date: '2027-05-02'
+  city: Norwich
+  state: CT
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: norwich-ct-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Holiday Inn
+  address: 10 Laura Blvd.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '06360'
+- name: Grand Rapids Monthly Coin Show
+  start_date: '2027-05-15'
+  end_date: '2027-05-15'
+  city: Walker
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: grand-rapids-monthly-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Neil Fonger American Legion Post 179
+  address: 2327 Wilson Ave.
+  zip: '49534'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Detroit Area Coin Show
+  start_date: '2027-05-16'
+  end_date: '2027-05-16'
+  city: Southfield
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: detroit-area-coin-shows
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: New Hope Banquet Hall
+  address: 24222 W. Nine Mile Rd.
+  zip: '48033'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Orono Coin Show
+  start_date: '2027-05-16'
+  end_date: '2027-05-16'
+  city: Orono
+  state: ME
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: orono-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Black Bear Inn
+  address: 4 Godfrey Dr.
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: 04469
+- name: Woonsocket Coin Show
+  start_date: '2027-05-16'
+  end_date: '2027-05-16'
+  city: Woonsocket
+  state: RI
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: woonsocket-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: 'Elk''s Lodge #850'
+  address: 380 Social Street
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: 02895
+- name: Augusta Coin Show
+  start_date: '2027-05-21'
+  end_date: '2027-05-22'
+  city: Augusta
+  state: GA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: augusta-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Columbia County Exhibition Center
+  address: 212 Partnership Dr
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '30909'
+- name: New Baltimore Monthly Coin Show
+  start_date: '2027-05-23'
+  end_date: '2027-05-23'
+  city: New Baltimore
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: new-baltimore-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Lempke-Blackwell VFW Post 7573
+  address: 35011 23 Mile Rd.
+  zip: '48047'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Greenacres Monthly Coin Show
+  start_date: '2027-05-23'
+  end_date: '2027-05-23'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: Livonia Monthly Coin Show
+  start_date: '2027-05-30'
+  end_date: '2027-05-30'
+  city: Livonia
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: livonia-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Livonia Elks Lodge #2246'
+  address: 31117 Plymouth Rd.
+  zip: '48150'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: PAN Coin Show
+  start_date: '2027-06-03'
+  end_date: '2027-06-05'
+  city: Monroeville
+  state: PA
+  categories:
+  - coins
+  url: https://www.pancoins.org
+  series_id: pan-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Monroeville Convention Center
+  zip: '15146'
+  organizer: Pennsylvania Association of Numismatists
+  source_url: https://www.pancoins.org
+- name: Apopka Monthly Coin Show
+  start_date: '2027-06-06'
+  end_date: '2027-06-06'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: Texas Numismatic Association Coin & Currency Show
+  start_date: '2027-06-11'
+  end_date: '2027-06-13'
+  city: Fort Worth
+  state: TX
+  categories:
+  - coins
+  url: https://texasnumismatics.org
+  series_id: tna-coin-show
+  last_verified: '2026-12-04'
+  venue: Will Rogers Memorial Center
+  table_count: 100
+  organizer: Texas Numismatic Association
+  source: seed
+  source_url: https://texasnumismatics.org
+  zip: '76102'
+- name: Detroit Area Coin Show
+  start_date: '2027-06-13'
+  end_date: '2027-06-13'
+  city: Southfield
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: detroit-area-coin-shows
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: New Hope Banquet Hall
+  address: 24222 W. Nine Mile Rd.
+  zip: '48033'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Raleigh Money Expo
+  start_date: '2027-06-17'
+  end_date: '2027-06-19'
+  city: Raleigh
+  state: NC
+  categories:
+  - multi
+  url: https://www.whitmanexpo.com/
+  series_id: raleigh-money-expo
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Raleigh Convention Center
+  admission: Free
+  organizer: Whitman Expos with the Raleigh Coin Club
+  source_url: https://www.whitmanexpo.com/
+  zip: '27608'
+- name: New Baltimore Monthly Coin Show
+  start_date: '2027-06-20'
+  end_date: '2027-06-20'
+  city: New Baltimore
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: new-baltimore-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Lempke-Blackwell VFW Post 7573
+  address: 35011 23 Mile Rd.
+  zip: '48047'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Pasadena Coin Show
+  start_date: '2027-06-26'
+  end_date: '2027-06-27'
+  city: Pasadena
+  state: TX
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: pasadena-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Pasadena Convention Center and Municipal Fairgrounds
+  address: 7902 Fairmont Pkwy
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '77505'
+- name: Livonia Monthly Coin Show
+  start_date: '2027-06-27'
+  end_date: '2027-06-27'
+  city: Livonia
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: livonia-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Livonia Elks Lodge #2246'
+  address: 31117 Plymouth Rd.
+  zip: '48150'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Greenacres Monthly Coin Show
+  start_date: '2027-06-27'
+  end_date: '2027-06-27'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: Apopka Monthly Coin Show
+  start_date: '2027-07-04'
+  end_date: '2027-07-04'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: Big Flats Coin Show
+  start_date: '2027-07-10'
+  end_date: '2027-07-10'
+  city: Big Flats
+  state: NY
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: big-flats-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Legion Post
+  address: 45 South Olcott Road
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '14814'
+- name: Detroit Area Coin Show
+  start_date: '2027-07-11'
+  end_date: '2027-07-11'
+  city: Southfield
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: detroit-area-coin-shows
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: New Hope Banquet Hall
+  address: 24222 W. Nine Mile Rd.
+  zip: '48033'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: FUN Summer Convention
+  start_date: '2027-07-15'
+  end_date: '2027-07-17'
+  city: Orlando
+  state: FL
+  categories:
+  - multi
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: fun-summer
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Orange County Convention Center
+  organizer: Florida United Numismatists
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32812'
+- name: New Baltimore Monthly Coin Show
+  start_date: '2027-07-18'
+  end_date: '2027-07-18'
+  city: New Baltimore
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: new-baltimore-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Lempke-Blackwell VFW Post 7573
+  address: 35011 23 Mile Rd.
+  zip: '48047'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Annandale Coin Show (summer)
+  start_date: '2027-07-24'
+  end_date: '2027-07-24'
+  city: Annandale
+  state: VA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: annandale-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Ernst Community Cultural Center
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '22003'
+- name: Fremont Coin Show
+  start_date: '2027-07-24'
+  end_date: '2027-07-25'
+  city: Fremont
+  state: CA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: fremont-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Elks Lodge
+  address: 38991 Farwell Dr
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '94536'
+- name: Livonia Monthly Coin Show
+  start_date: '2027-07-25'
+  end_date: '2027-07-25'
+  city: Livonia
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: livonia-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Livonia Elks Lodge #2246'
+  address: 31117 Plymouth Rd.
+  zip: '48150'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Royal Oak Coins & Collectibles Show
+  start_date: '2027-08-01'
+  end_date: '2027-08-01'
+  city: Royal Oak
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: royal-oak-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Royal Oak Detroit Elks Lodge #34'
+  address: 2401 E. 4th St.
+  zip: '48067'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Apopka Monthly Coin Show
+  start_date: '2027-08-01'
+  end_date: '2027-08-01'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: Grand Rapids Monthly Coin Show
+  start_date: '2027-08-07'
+  end_date: '2027-08-07'
+  city: Walker
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: grand-rapids-monthly-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Neil Fonger American Legion Post 179
+  address: 2327 Wilson Ave.
+  zip: '49534'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Detroit Area Coin Show
+  start_date: '2027-08-08'
+  end_date: '2027-08-08'
+  city: Southfield
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: detroit-area-coin-shows
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: New Hope Banquet Hall
+  address: 24222 W. Nine Mile Rd.
+  zip: '48033'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: ANA World's Fair of Money 2027
+  start_date: 2027-08-10
+  end_date: 2027-08-14
+  venue: Donald E. Stephens Convention Center
+  address: 5555 N River Rd
+  city: Rosemont
+  state: IL
+  zip: '60018'
+  categories:
+  - coins
+  organizer: American Numismatic Association
+  url: https://www.money.org/worldsfairofmoney/
+  series_id: ana-worlds-fair-of-money
+  last_verified: 2026-12-04
+  source: seed
+  source_url: https://www.money.org/worldsfairofmoney/
+- name: New Baltimore Monthly Coin Show
+  start_date: '2027-08-15'
+  end_date: '2027-08-15'
+  city: New Baltimore
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: new-baltimore-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Lempke-Blackwell VFW Post 7573
+  address: 35011 23 Mile Rd.
+  zip: '48047'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Kentucky State Coin Show (LKSNA)
+  start_date: '2027-08-19'
+  end_date: '2027-08-21'
+  city: Shepherdsville
+  state: KY
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: kentucky-state-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Paroquet Springs Conference Center
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '40165'
+- name: Crescent City Coin Club Show (August)
+  start_date: '2027-08-20'
+  end_date: '2027-08-21'
+  city: Kenner
+  state: LA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: crescent-city-coin-club-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: The Landing Ballroom
+  organizer: Crescent City Coin Club
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '70062'
+- name: Tyler Coin Show
+  start_date: '2027-08-20'
+  end_date: '2027-08-21'
+  city: Tyler
+  state: TX
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: tyler-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: W. T. Brookshire Convention Center
+  address: 2000 W. Front St
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '75711'
+- name: Greenacres Monthly Coin Show
+  start_date: '2027-08-22'
+  end_date: '2027-08-22'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: Sumter Coin Show
+  start_date: '2027-08-27'
+  end_date: '2027-08-28'
+  city: Sumter
+  state: SC
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: sumter-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Saint Mark Banquet and Conference Center
+  address: 2320 Four Bridges Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '29150'
+- name: Livonia Monthly Coin Show
+  start_date: '2027-08-29'
+  end_date: '2027-08-29'
+  city: Livonia
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: livonia-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Livonia Elks Lodge #2246'
+  address: 31117 Plymouth Rd.
+  zip: '48150'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Mountain Home Coin Show
+  start_date: '2027-09-03'
+  end_date: '2027-09-04'
+  city: Mountain Home
+  state: AR
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: mountain-home-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Ramada Inn
+  address: 1127 North East Hwy 62/412
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '72653'
+- name: Royal Oak Coins & Collectibles Show
+  start_date: '2027-09-05'
+  end_date: '2027-09-05'
+  city: Royal Oak
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: royal-oak-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: 'Royal Oak Detroit Elks Lodge #34'
+  address: 2401 E. 4th St.
+  zip: '48067'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Apopka Monthly Coin Show
+  start_date: '2027-09-05'
+  end_date: '2027-09-05'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: Detroit Area Coin Show
+  start_date: '2027-09-12'
+  end_date: '2027-09-12'
+  city: Southfield
+  state: MI
+  categories:
+  - coins
+  url: https://michigancoinclub.org/all-local-coin-shows/
+  series_id: detroit-area-coin-shows
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: New Hope Banquet Hall
+  address: 24222 W. Nine Mile Rd.
+  zip: '48033'
+  admission: Generally free
+  source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Long Beach Expo (fall)
+  start_date: '2027-09-23'
+  end_date: '2027-09-26'
+  city: Long Beach
+  state: CA
+  categories:
+  - coins
+  - currency
+  url: https://www.longbeachexpo.com
+  series_id: long-beach-expo
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Long Beach Convention Center
+  organizer: Stack's Bowers Galleries
+  source_url: https://www.longbeachexpo.com
+  zip: '90813'
+- name: Central Alabama Coin Show (fall)
+  start_date: '2027-09-25'
+  end_date: '2027-09-25'
+  city: Trussville
+  state: AL
+  categories:
+  - coins
+  url: https://alabamacoinshow.com/shows
+  series_id: central-alabama-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Trussville Civic Center
+  address: 5381 Trussville-Clay Road
+  zip: '35173'
+  organizer: Central Alabama Coin Show
+  source_url: https://alabamacoinshow.com/shows
+- name: Greenacres Monthly Coin Show
+  start_date: '2027-09-26'
+  end_date: '2027-09-26'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: NCNA Annual Convention
+  start_date: '2027-10-01'
+  end_date: '2027-10-03'
+  city: Concord
+  state: NC
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: ncna-convention
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Cabarrus Arena & Events Center
+  address: 4751 NC Hwy 49
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '28025'
+- name: Apopka Monthly Coin Show
+  start_date: '2027-10-03'
+  end_date: '2027-10-03'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: Whitman Baltimore Coin Expo
+  start_date: '2027-10-07'
+  end_date: '2027-10-09'
+  city: Baltimore
+  state: MD
+  categories:
+  - coins
+  url: https://whitmanexpo.com
+  series_id: whitman-expo
+  last_verified: '2026-12-04'
+  organizer: Whitman Expos
+  source: seed
+  source_url: https://whitmanexpo.com
+  zip: '21201'
+- name: Northwest Coin Club Money Show (fall)
+  start_date: '2027-10-08'
+  end_date: '2027-10-10'
+  city: Brooklyn Center
+  state: MN
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: nw-coin-club-fall
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Earle Brown Heritage Center
+  organizer: Northwest Coin Club
+  zip: '55430'
+  source_url: https://www.numismaticnews.net/events/show-calendar
+- name: Florence Coin Show
+  start_date: '2027-10-16'
+  end_date: '2027-10-16'
+  city: Florence
+  state: SC
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: florence-sc-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: SiMT Conference Hall
+  address: 1951 Pisgah Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '29505'
+- name: Woonsocket Coin Show
+  start_date: '2027-10-17'
+  end_date: '2027-10-17'
+  city: Woonsocket
+  state: RI
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: woonsocket-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: 'Elk''s Lodge #850'
+  address: 380 Social Street
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: 02895
+- name: Greenacres Monthly Coin Show
+  start_date: '2027-10-24'
+  end_date: '2027-10-24'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: Great American Coin & Collectibles Show (fall)
+  start_date: '2027-10-27'
+  end_date: '2027-10-30'
+  city: Rosemont
+  state: IL
+  categories:
+  - coins
+  url: https://coinweek.com/great-american-coin-show-announces-three-year-return-to-rosemont-through-2029/
+  series_id: great-american-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
+  venue: Donald E. Stephens Convention Center
+  address: 5555 N. River Road
+  zip: '60018'
+  organizer: Shepherd Expos Management
+  source_url: https://coinweek.com/great-american-coin-show-announces-three-year-return-to-rosemont-through-2029/
+- name: Apopka Monthly Coin Show
+  start_date: '2027-11-07'
+  end_date: '2027-11-07'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
+- name: Tennessee State Numismatic Society Fall Show
+  start_date: '2027-11-12'
+  end_date: '2027-11-14'
+  city: Chattanooga
+  state: TN
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: tsns-fall
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Camp Jordan Arena
+  organizer: Tennessee State Numismatic Society
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '37403'
+- name: Cross Lanes Coin Show
+  start_date: '2027-11-12'
+  end_date: '2027-11-12'
+  city: Cross Lanes
+  state: WV
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: cross-lanes-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Tyler Mountain Community Center
+  address: 5380 Big Tyler Road
+  zip: '25313'
+  source_url: https://www.numismaticnews.net/events/show-calendar
+- name: Big Flats Coin Show
+  start_date: '2027-11-13'
+  end_date: '2027-11-13'
+  city: Big Flats
+  state: NY
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: big-flats-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Legion Post
+  address: 45 South Olcott Road
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '14814'
+- name: Crescent City Coin Club Show (November)
+  start_date: '2027-11-19'
+  end_date: '2027-11-20'
+  city: Kenner
+  state: LA
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: crescent-city-coin-club-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: The Landing Ballroom
+  organizer: Crescent City Coin Club
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '70062'
+- name: Greenacres Monthly Coin Show
+  start_date: '2027-11-28'
+  end_date: '2027-11-28'
+  city: Greenacres
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: greenacres-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Polish Club
+  address: 4725 Lake Worth Rd
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '33454'
+- name: Apopka Monthly Coin Show
+  start_date: '2027-12-05'
+  end_date: '2027-12-05'
+  city: Apopka
+  state: FL
+  categories:
+  - coins
+  url: https://www.numismaticnews.net/events/show-calendar
+  series_id: apopka-coin-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Apopka Community Center
+  address: 519 S. Central Ave
+  source_url: https://www.numismaticnews.net/events/show-calendar
+  zip: '32704'
