@@ -29,8 +29,8 @@ export function HomePage() {
   return (
     <div className="space-y-10">
       <section className="pt-6 text-center">
-        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Find coin shows{stats.data?.auctions ? " and auctions" : ""} near you</h1>
-        <p className="mx-auto mt-3 max-w-xl text-zinc-400">Coin shows, currency expos and numismatic conventions. Search by ZIP, radius, state and date.</p>
+        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Find coin &amp; currency shows{stats.data?.auctions ? " and auctions" : ""} near you</h1>
+        <p className="mx-auto mt-3 max-w-xl text-zinc-400">Coin shows, paper-money and currency expos, Confederate and obsolete notes, tokens and numismatic conventions. Search by ZIP, radius, state and date.</p>
         <form onSubmit={go} className="mx-auto mt-6 flex max-w-md gap-2">
           <ClearableInput className="flex-1" value={near} onChange={setNear} onClear={() => { setNear(""); setApplied(""); localStorage.removeItem("near"); }} placeholder="ZIP or City, ST" aria-label="ZIP or city" autoComplete="off" />
           <button className="btn whitespace-nowrap" type="submit"><Search size={16} /> Find shows</button>

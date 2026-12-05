@@ -1,6 +1,6 @@
 """Shared constants: categories, states and the shows table schema (used by the API and data/build_db.py)."""
 CATEGORIES = {
-    "coins": "Coins", "currency": "Paper money", "bullion": "Gold, silver & bullion", "tokens": "Tokens & medals", "multi": "Multi-category",
+    "coins": "Coins", "currency": "Paper money & notes", "obsolete": "Confederate & obsolete notes", "bullion": "Gold, silver & bullion", "tokens": "Tokens & medals", "multi": "Multi-category",
 }
 EVENT_TYPES = {"show": "Show", "auction": "Auction"}
 STATUSES = ("scheduled", "cancelled", "postponed")
