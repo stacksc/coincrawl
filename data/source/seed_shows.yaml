@@ -511,22 +511,6 @@
   zip: '10017'
   admission: Public 3-day pass (Fri-Sun) $30
   source_url: https://www.nyinc.info
-- name: Conroe Coin Show
-  start_date: '2027-01-14'
-  end_date: '2027-01-16'
-  city: Conroe
-  state: TX
-  categories:
-  - coins
-  url: https://www.numismaticnews.net/events/show-calendar
-  series_id: conroe-coin-show
-  last_verified: '2026-12-04'
-  event_type: show
-  source: listing
-  venue: Lone Star Convention Center
-  address: 9055 Airport Rd
-  source_url: https://www.numismaticnews.net/events/show-calendar
-  zip: '77305'
 - name: Wilmington Coin Show
   start_date: '2027-01-14'
   end_date: '2027-01-16'
@@ -545,6 +529,24 @@
   organizer: Wilmington Coin Club of Delaware
   source: seed
   source_url: https://sites.google.com/site/wilmingtoncoinclubofdelaware/wilmington-coin-show
+- name: 70th Houston Money Show
+  start_date: '2027-01-14'
+  end_date: '2027-01-16'
+  city: Conroe
+  state: TX
+  venue: Lone Star Convention Center
+  address: 9055 Airport Road @ FM 3083
+  zip: '77303'
+  admission: Free
+  table_count: 125
+  organizer: Greater Houston Coin Club
+  url: https://www.houstoncoinshow.org
+  series_id: houston-money-show
+  categories:
+  - multi
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
 - name: Vero Beach Coin Show
   start_date: '2027-01-16'
   end_date: '2027-01-17'
@@ -754,6 +756,24 @@
   source_url: https://lowcountrycoinclub.com/coin-shows
   event_type: show
   zip: '29456'
+- name: Colorado Money Show
+  start_date: '2027-01-29'
+  end_date: '2027-01-30'
+  city: Golden
+  state: CO
+  venue: Jefferson County Fairgrounds
+  address: 15200 W 6th Avenue
+  zip: '80401'
+  admission: Free admission and parking; $10 early bird
+  table_count: 100
+  organizer: Denver Coin Club
+  url: https://www.denvercoinclub.org/dcc-coin-show
+  series_id: colorado-money-show
+  categories:
+  - multi
+  last_verified: '2026-12-04'
+  event_type: show
+  source: seed
 - name: Orange Coin Show
   start_date: '2027-01-30'
   end_date: '2027-01-30'
@@ -1584,17 +1604,19 @@
   end_date: '2027-04-18'
   city: Dalton
   state: GA
-  categories:
-  - coins
-  url: https://www.numismaticnews.net/events/show-calendar
+  venue: Dalton Convention Center
+  address: 2211 Tony Ingle Parkway
+  zip: '30720'
+  admission: Free (photo ID required)
+  organizer: Georgia Numismatic Association
+  url: https://www.gamoney.org/coin-show/
   series_id: gna-coin-show
+  categories:
+  - multi
+  - currency
   last_verified: '2026-12-04'
   event_type: show
-  source: listing
-  venue: Dalton Convention Center
-  organizer: Georgia Numismatic Association
-  source_url: https://www.numismaticnews.net/events/show-calendar
-  zip: '30719'
+  source: seed
 - name: Grand Rapids Coin Club Coin Show
   start_date: '2027-04-17'
   end_date: '2027-04-17'
@@ -2614,22 +2636,23 @@
   address: 4725 Lake Worth Rd
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '33454'
-- name: NCNA Annual Convention
-  start_date: '2027-10-01'
+- name: NCNA 69th Annual Convention and Show
+  start_date: '2027-09-30'
   end_date: '2027-10-03'
   city: Concord
   state: NC
-  categories:
-  - coins
-  url: https://www.numismaticnews.net/events/show-calendar
+  venue: Cabarrus Arena and Events Center
+  address: 4751 Highway 49
+  zip: '28025'
+  admission: Early entry $50 (Thu 9/30 3-8pm)
+  organizer: North Carolina Numismatic Association
+  url: https://ncna.club/convention/
   series_id: ncna-convention
+  categories:
+  - multi
   last_verified: '2026-12-04'
   event_type: show
-  source: listing
-  venue: Cabarrus Arena & Events Center
-  address: 4751 NC Hwy 49
-  source_url: https://www.numismaticnews.net/events/show-calendar
-  zip: '28025'
+  source: seed
 - name: Apopka Monthly Coin Show
   start_date: '2027-10-03'
   end_date: '2027-10-03'
