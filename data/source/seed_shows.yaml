@@ -82,6 +82,23 @@
   address: 55 Ariadne Road
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '02026'
+- name: Garden State Coin, Stamp & Currency Show (December 2026)
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Parsippany
+  state: NJ
+  venue: Police Athletic League (PAL) Building
+  address: 33 Baldwin Road
+  categories:
+  - coins
+  - currency
+  url: https://findbullionprices.com/blog/upcoming-new-jersey-coin-shows/
+  series_id: garden-state-coin-stamp-currency-show
+  last_verified: '2026-12-05'
+  source: listing
+  source_url: https://findbullionprices.com/blog/upcoming-new-jersey-coin-shows/
+  event_type: show
+  zip: '07054'
 - name: Annandale Coin Show
   start_date: '2026-12-12'
   end_date: '2026-12-13'
@@ -181,6 +198,43 @@
   address: 630 Grassy Hill Road
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '06477'
+- name: Oregon Coin, Currency, Token & Medal Show (December 2026)
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Wilsonville
+  state: OR
+  venue: Holiday Inn
+  address: 25425 SW 95th Ave.
+  categories:
+  - coins
+  - currency
+  - tokens
+  organizer: Randy Van Wie
+  url: https://www.pnna.org/wp/events/event-calendar/
+  series_id: wilsonville-or-coin-currency-token-medal-show
+  last_verified: '2026-12-05'
+  source: seed
+  source_url: https://www.pnna.org/wp/events/event-calendar/
+  event_type: show
+  zip: '97070'
+- name: Burlington Coin Show (December 2026)
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Burlington
+  state: NJ
+  venue: Burlington Masonic Lodge
+  address: 2308 Mt. Holly Rd.
+  zip: 08016
+  categories:
+  - coins
+  - currency
+  - bullion
+  url: https://www.uscoinshows.com/shows/nj/burlington-coin-show-2nd-sunday/ics
+  series_id: burlington-nj-coin-show
+  last_verified: '2026-12-05'
+  source: listing
+  source_url: https://www.uscoinshows.com/shows/nj/burlington-coin-show-2nd-sunday/ics
+  event_type: show
 - name: Horst Auctioneers Coin Auction (December)
   event_type: auction
   start_date: 2026-12-17
@@ -247,6 +301,23 @@
   address: 21 Cedar St.
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '06770'
+- name: Salem Coin & Stamp Show (December 2026)
+  start_date: '2026-12-19'
+  end_date: '2026-12-20'
+  city: Rickreall
+  state: OR
+  venue: Polk County Fairgrounds, Building A
+  address: 520 S. Pacific Hwy West
+  categories:
+  - coins
+  organizer: Salem Numismatic Society
+  url: https://www.pnna.org/wp/events/event-calendar/
+  series_id: salem-or-coin-stamp-show
+  last_verified: '2026-12-05'
+  source: seed
+  source_url: https://www.pnna.org/wp/events/event-calendar/
+  event_type: show
+  zip: '97371'
 - name: Greater Atlanta Coin Show
   start_date: '2026-12-20'
   end_date: '2026-12-20'
@@ -579,6 +650,23 @@
   address: 1877 Shriners Way
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '15144'
+- name: Boeing Employees' Coin Club Show
+  start_date: '2027-01-16'
+  end_date: '2027-01-16'
+  city: Kent
+  state: WA
+  venue: Kent Commons
+  address: 525 4th Ave. N
+  categories:
+  - coins
+  organizer: Boeing Employees' Coin Club
+  url: https://www.pnna.org/wp/events/event-calendar/
+  series_id: boeing-employees-coin-club-show
+  last_verified: '2026-12-05'
+  source: seed
+  source_url: https://www.pnna.org/wp/events/event-calendar/
+  event_type: show
+  zip: '98030'
 - name: Lincoln Coin Club Coin & Collectibles Show
   start_date: '2027-01-17'
   end_date: '2027-01-17'
@@ -806,6 +894,40 @@
   address: 120 Cherry St.
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '22181'
+- name: Olympia Coin Club Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Lacey
+  state: WA
+  venue: Expo Hall, Thurston County Fairgrounds
+  address: 3054 Carpenter
+  categories:
+  - coins
+  organizer: Olympia Coin Club
+  url: https://www.pnna.org/wp/events/event-calendar/
+  series_id: olympia-coin-club-show
+  last_verified: '2026-12-05'
+  source: seed
+  source_url: https://www.pnna.org/wp/events/event-calendar/
+  event_type: show
+  zip: '98509'
+- name: Mesa Coin Club Annual Coin Show
+  start_date: '2027-01-30'
+  end_date: '2027-01-31'
+  city: Phoenix
+  state: AZ
+  venue: Phoenix Shrine Auditorium & Event Center
+  address: 552 N. 40th Street
+  zip: '85008'
+  categories:
+  - coins
+  organizer: Mesa Coin Club
+  url: https://www.cantonfair.net/event/59400-mesa-coin-club-annual-coin-show
+  series_id: mesa-coin-club-show
+  last_verified: '2026-12-05'
+  source: listing
+  source_url: https://www.cantonfair.net/event/59400-mesa-coin-club-annual-coin-show
+  event_type: show
 - name: Livonia Monthly Coin Show
   start_date: '2027-01-31'
   end_date: '2027-01-31'
@@ -873,6 +995,40 @@
   address: 164 Ft. Couch Rd.
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '15212'
+- name: Kent Valley Coin Show (February 2027)
+  start_date: '2027-02-06'
+  end_date: '2027-02-06'
+  city: Kent
+  state: WA
+  venue: Kent Commons
+  address: 525 4th Ave. N
+  categories:
+  - coins
+  organizer: Scott Loos
+  url: https://www.pnna.org/wp/events/event-calendar/
+  series_id: kent-valley-coin-show
+  last_verified: '2026-12-05'
+  source: seed
+  source_url: https://www.pnna.org/wp/events/event-calendar/
+  event_type: show
+  zip: '98030'
+- name: McMinnville Coin Club Show
+  start_date: '2027-02-06'
+  end_date: '2027-02-07'
+  city: Lincoln City
+  state: OR
+  venue: Chinook Winds Casino Resort
+  address: 1777 NW 44th St.
+  categories:
+  - coins
+  organizer: McMinnville Coin Club
+  url: https://www.pnna.org/wp/events/event-calendar/
+  series_id: mcminnville-coin-club-show
+  last_verified: '2026-12-05'
+  source: seed
+  source_url: https://www.pnna.org/wp/events/event-calendar/
+  event_type: show
+  zip: '97367'
 - name: Detroit Area Coin Show
   start_date: '2027-02-07'
   end_date: '2027-02-07'
@@ -989,6 +1145,22 @@
   address: 7300 Hacks Cross Rd
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '38654'
+- name: Greater Tacoma Coin Show
+  start_date: '2027-02-20'
+  end_date: '2027-02-20'
+  city: Tacoma
+  state: WA
+  venue: Holiday Inn Express (I-5 and Bridgeport Way)
+  categories:
+  - coins
+  organizer: David F. Schmidt
+  url: https://www.pnna.org/wp/events/event-calendar/
+  series_id: greater-tacoma-coin-show
+  last_verified: '2026-12-05'
+  source: seed
+  source_url: https://www.pnna.org/wp/events/event-calendar/
+  event_type: show
+  zip: '98418'
 - name: Winter International Coin Show
   start_date: '2027-02-21'
   end_date: '2027-02-21'
@@ -1451,6 +1623,22 @@
   address: 4725 Lake Worth Rd
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '33454'
+- name: Las Vegas Numismatic Society Coin Show
+  start_date: '2027-04-01'
+  end_date: '2027-04-03'
+  city: Las Vegas
+  state: NV
+  venue: Tuscany Suites & Casino
+  categories:
+  - coins
+  organizer: Las Vegas Numismatic Society
+  url: https://www.cantonfair.net/event/30971-the-las-vegas-numismatic-society-coin-show
+  series_id: las-vegas-numismatic-society-show
+  last_verified: '2026-12-05'
+  source: listing
+  source_url: https://www.cantonfair.net/event/30971-the-las-vegas-numismatic-society-coin-show
+  event_type: show
+  zip: '89102'
 - name: PNNA/WCC Spring Coin Show
   start_date: '2027-04-02'
   end_date: '2027-04-04'
@@ -2569,6 +2757,23 @@
   address: 519 S. Central Ave
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '32704'
+- name: Tacoma-Lakewood Coin Club Annual Coin Show
+  start_date: '2027-09-11'
+  end_date: '2027-09-11'
+  city: Tacoma
+  state: WA
+  venue: AMVETS Post
+  address: 5717 South Tyler Street
+  categories:
+  - coins
+  organizer: Tacoma-Lakewood Coin Club
+  url: https://tlcc.info
+  series_id: tacoma-lakewood-coin-club-show
+  last_verified: '2026-12-05'
+  source: seed
+  source_url: https://tlcc.info
+  event_type: show
+  zip: '98418'
 - name: Detroit Area Coin Show
   start_date: '2027-09-12'
   end_date: '2027-09-12'
