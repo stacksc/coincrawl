@@ -1161,6 +1161,21 @@
   source_url: https://www.pnna.org/wp/events/event-calendar/
   event_type: show
   zip: '98418'
+- name: Lafayette Numismatic Society Coin Show
+  start_date: '2027-02-20'
+  end_date: '2027-02-20'
+  city: Lafayette
+  state: IN
+  organizer: Lafayette Numismatic Society Coin Show
+  categories:
+  - coins
+  url: https://sites.google.com/view/lafayettecoinclub
+  series_id: lafayette-coin-show
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://sites.google.com/view/lafayettecoinclub
+  zip: '47905'
 - name: Winter International Coin Show
   start_date: '2027-02-21'
   end_date: '2027-02-21'
@@ -2119,6 +2134,21 @@
   zip: '49534'
   admission: Generally free
   source_url: https://michigancoinclub.org/all-local-coin-shows/
+- name: Lafayette Numismatic Society Coin Show
+  start_date: '2027-05-15'
+  end_date: '2027-05-15'
+  city: Lafayette
+  state: IN
+  organizer: Lafayette Numismatic Society Coin Show
+  categories:
+  - coins
+  url: https://sites.google.com/view/lafayettecoinclub
+  series_id: lafayette-coin-show
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://sites.google.com/view/lafayettecoinclub
+  zip: '47905'
 - name: Detroit Area Coin Show
   start_date: '2027-05-16'
   end_date: '2027-05-16'
@@ -2920,6 +2950,21 @@
   address: 1951 Pisgah Rd
   source_url: https://www.numismaticnews.net/events/show-calendar
   zip: '29505'
+- name: Lafayette Numismatic Society Coin Show
+  start_date: '2027-10-16'
+  end_date: '2027-10-16'
+  city: Lafayette
+  state: IN
+  organizer: Lafayette Numismatic Society Coin Show
+  categories:
+  - coins
+  url: https://sites.google.com/view/lafayettecoinclub
+  series_id: lafayette-coin-show
+  last_verified: '2026-12-06'
+  event_type: show
+  source: seed
+  source_url: https://sites.google.com/view/lafayettecoinclub
+  zip: '47905'
 - name: Woonsocket Coin Show
   start_date: '2027-10-17'
   end_date: '2027-10-17'
