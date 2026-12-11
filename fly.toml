@@ -11,6 +11,7 @@ primary_region = 'ord'
 
 [env]
   HIT_SITE = "coincrawl"
+  HIT_GEO = "1"
   SITE_URL = 'https://coincrawl.cloud'
 
 [http_service]
